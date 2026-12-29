@@ -7,3 +7,5 @@ Strengthens resume bullets with strong action verbs and structure, using only yo
 Run `/resume-bullet-booster` followed by your current bullets and the facts behind them — or just say "Improve my resume bullets".
 
 Created by Aryanmouli Cherupalli.
+
+A Claude skill by Aryanmouli Cherupalli.
